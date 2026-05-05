@@ -1,0 +1,15 @@
+import type { MenuItem } from '../../domain/entities/menu-catalog';
+import type { UserRole } from '../../domain/entities/user-role.type';
+
+export interface LoginResponseDto {
+  access_token: string;
+  refresh_token: string;
+  expires_in: number;
+  user: {
+    id: string;
+    name: string;
+    email: string;
+    role: UserRole;
+    menu: MenuItem[];
+  };
+}
